@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #333;
+}
+
+#game-container {
+    position: relative;
+    border: 2px solid #000;
+}
+
+#game-canvas {
+    display: block;
+}
+
+#ui-container {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+}
+
+#inventory-btn, #pause-btn {
+    margin-left: 10px;
+    padding: 0;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+#inventory-btn img, #pause-btn img {
+    width: 32px;
+    height: 32px;
+}
+
+#inventory-modal, #pause-menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    border: 2px solid #fff;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
